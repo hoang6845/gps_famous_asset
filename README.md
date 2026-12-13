@@ -6,7 +6,8 @@ Remote image library for the GPS Camera Famous Places feature.
 - `manifest.json`: filenames, byte sizes and SHA-256 hashes.
 - `data_famous.json`: reference copy of the app's place metadata.
 - `famous_assets_config.json`: JSON value for Firebase Remote Config.
-- `reference_audit.json`: pre-existing missing/unused image references in the catalog.
+- `reference_audit.json`: current missing/unused references and places without photos.
+- `reference_fixes.json`: exact corrections made to the original catalog.
 
 ## Android configuration
 
@@ -45,12 +46,21 @@ Malformed configuration falls back to the bundled default. Blank keys and failed
 downloads use the app's small placeholder. Fresh installs need internet to view
 remote images; previously downloaded images can be served from Glide cache.
 
-## Existing catalog issues
+## Catalog reference corrections
 
-The original catalog contains 326 image keys without an exact matching file,
-including `surf_sport_*` versus `surt_sports_*` and genuinely absent image files.
-All existing files were preserved by name. The audit lists these references so
-they can be corrected or mapped through `overrides` without changing the app.
+The original catalog had 326 unmatched image keys. The catalog now has zero
+non-empty references to missing files:
+
+- Corrected 83 known filename mismatches (`surf_sport_*` to `surt_sports_*`).
+- Removed 205 unavailable photos from place galleries.
+- Replaced 20 missing covers with an existing gallery image of the same place.
+- Kept 18 places with no available photos, using a blank cover key so Android
+  renders its placeholder and skips remote requests for those covers.
+- Used the existing cover as the gallery photo for 17 places with no other photos.
+
+All 271 places, IDs, descriptions, categories and coordinates are preserved.
+All 1,441 image files are preserved. `reference_fixes.json` records each change.
+The base URL and Remote Config value do not need to change for this correction.
 
 ## Verification
 

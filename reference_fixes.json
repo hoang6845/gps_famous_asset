@@ -1,0 +1,1353 @@
+{
+  "renamed": [
+    {
+      "from": "surf_sport_1_1",
+      "to": "surt_sports_1_1"
+    },
+    {
+      "from": "surf_sport_1_2",
+      "to": "surt_sports_1_2"
+    },
+    {
+      "from": "surf_sport_1_3",
+      "to": "surt_sports_1_3"
+    },
+    {
+      "from": "surf_sport_1_4",
+      "to": "surt_sports_1_4"
+    },
+    {
+      "from": "surf_sport_1_5",
+      "to": "surt_sports_1_5"
+    },
+    {
+      "from": "surf_sport_1",
+      "to": "surt_sports_1"
+    },
+    {
+      "from": "surf_sport_2",
+      "to": "surt_sports_2"
+    },
+    {
+      "from": "surf_sport_3_1",
+      "to": "surt_sports_3_1"
+    },
+    {
+      "from": "surf_sport_3_2",
+      "to": "surt_sports_3_2"
+    },
+    {
+      "from": "surf_sport_3_3",
+      "to": "surt_sports_3_3"
+    },
+    {
+      "from": "surf_sport_3_4",
+      "to": "surt_sports_3_4"
+    },
+    {
+      "from": "surf_sport_3_5",
+      "to": "surt_sports_3_5"
+    },
+    {
+      "from": "surf_sport_3",
+      "to": "surt_sports_3"
+    },
+    {
+      "from": "surf_sport_4_1",
+      "to": "surt_sports_4_1"
+    },
+    {
+      "from": "surf_sport_4_2",
+      "to": "surt_sports_4_2"
+    },
+    {
+      "from": "surf_sport_4_3",
+      "to": "surt_sports_4_3"
+    },
+    {
+      "from": "surf_sport_4_4",
+      "to": "surt_sports_4_4"
+    },
+    {
+      "from": "surf_sport_4_5",
+      "to": "surt_sports_4_5"
+    },
+    {
+      "from": "surf_sport_4",
+      "to": "surt_sports_4"
+    },
+    {
+      "from": "surf_sport_5",
+      "to": "surt_sports_5"
+    },
+    {
+      "from": "surf_sport_6_5",
+      "to": "surt_sports_6_5"
+    },
+    {
+      "from": "surf_sport_6",
+      "to": "surt_sports_6"
+    },
+    {
+      "from": "surf_sport_7_1",
+      "to": "surt_sports_7_1"
+    },
+    {
+      "from": "surf_sport_7_2",
+      "to": "surt_sports_7_2"
+    },
+    {
+      "from": "surf_sport_7_3",
+      "to": "surt_sports_7_3"
+    },
+    {
+      "from": "surf_sport_7_4",
+      "to": "surt_sports_7_4"
+    },
+    {
+      "from": "surf_sport_7_5",
+      "to": "surt_sports_7_5"
+    },
+    {
+      "from": "surf_sport_7",
+      "to": "surt_sports_7"
+    },
+    {
+      "from": "surf_sport_8_1",
+      "to": "surt_sports_8_1"
+    },
+    {
+      "from": "surf_sport_8_2",
+      "to": "surt_sports_8_2"
+    },
+    {
+      "from": "surf_sport_8_3",
+      "to": "surt_sports_8_3"
+    },
+    {
+      "from": "surf_sport_8_4",
+      "to": "surt_sports_8_4"
+    },
+    {
+      "from": "surf_sport_8_5",
+      "to": "surt_sports_8_5"
+    },
+    {
+      "from": "surf_sport_8",
+      "to": "surt_sports_8"
+    },
+    {
+      "from": "surf_sport_9",
+      "to": "surt_sports_9"
+    },
+    {
+      "from": "surf_sport_10",
+      "to": "surt_sports_10"
+    },
+    {
+      "from": "surf_sport_11",
+      "to": "surt_sports_11"
+    },
+    {
+      "from": "surf_sport_12_4",
+      "to": "surt_sports_12_4"
+    },
+    {
+      "from": "surf_sport_12_5",
+      "to": "surt_sports_12_5"
+    },
+    {
+      "from": "surf_sport_12",
+      "to": "surt_sports_12"
+    },
+    {
+      "from": "surf_sport_13",
+      "to": "surt_sports_13"
+    },
+    {
+      "from": "surf_sport_14_1",
+      "to": "surt_sports_14_1"
+    },
+    {
+      "from": "surf_sport_14_2",
+      "to": "surt_sports_14_2"
+    },
+    {
+      "from": "surf_sport_14_3",
+      "to": "surt_sports_14_3"
+    },
+    {
+      "from": "surf_sport_14_4",
+      "to": "surt_sports_14_4"
+    },
+    {
+      "from": "surf_sport_14_5",
+      "to": "surt_sports_14_5"
+    },
+    {
+      "from": "surf_sport_14",
+      "to": "surt_sports_14"
+    },
+    {
+      "from": "surf_sport_15_1",
+      "to": "surt_sports_15_1"
+    },
+    {
+      "from": "surf_sport_15_2",
+      "to": "surt_sports_15_2"
+    },
+    {
+      "from": "surf_sport_15_3",
+      "to": "surt_sports_15_3"
+    },
+    {
+      "from": "surf_sport_15_4",
+      "to": "surt_sports_15_4"
+    },
+    {
+      "from": "surf_sport_15_5",
+      "to": "surt_sports_15_5"
+    },
+    {
+      "from": "surf_sport_15",
+      "to": "surt_sports_15"
+    },
+    {
+      "from": "surf_sport_16_1",
+      "to": "surt_sports_16_1"
+    },
+    {
+      "from": "surf_sport_16_2",
+      "to": "surt_sports_16_2"
+    },
+    {
+      "from": "surf_sport_16_3",
+      "to": "surt_sports_16_3"
+    },
+    {
+      "from": "surf_sport_16_4",
+      "to": "surt_sports_16_4"
+    },
+    {
+      "from": "surf_sport_16_5",
+      "to": "surt_sports_16_5"
+    },
+    {
+      "from": "surf_sport_16",
+      "to": "surt_sports_16"
+    },
+    {
+      "from": "surf_sport_17_1",
+      "to": "surt_sports_17_1"
+    },
+    {
+      "from": "surf_sport_17_2",
+      "to": "surt_sports_17_2"
+    },
+    {
+      "from": "surf_sport_17_3",
+      "to": "surt_sports_17_3"
+    },
+    {
+      "from": "surf_sport_17_4",
+      "to": "surt_sports_17_4"
+    },
+    {
+      "from": "surf_sport_17_5",
+      "to": "surt_sports_17_5"
+    },
+    {
+      "from": "surf_sport_17",
+      "to": "surt_sports_17"
+    },
+    {
+      "from": "surf_sport_18_1",
+      "to": "surt_sports_18_1"
+    },
+    {
+      "from": "surf_sport_18_2",
+      "to": "surt_sports_18_2"
+    },
+    {
+      "from": "surf_sport_18_3",
+      "to": "surt_sports_18_3"
+    },
+    {
+      "from": "surf_sport_18_4",
+      "to": "surt_sports_18_4"
+    },
+    {
+      "from": "surf_sport_18_5",
+      "to": "surt_sports_18_5"
+    },
+    {
+      "from": "surf_sport_18",
+      "to": "surt_sports_18"
+    },
+    {
+      "from": "surf_sport_19_1",
+      "to": "surt_sports_19_1"
+    },
+    {
+      "from": "surf_sport_19_2",
+      "to": "surt_sports_19_2"
+    },
+    {
+      "from": "surf_sport_19_3",
+      "to": "surt_sports_19_3"
+    },
+    {
+      "from": "surf_sport_19_4",
+      "to": "surt_sports_19_4"
+    },
+    {
+      "from": "surf_sport_19_5",
+      "to": "surt_sports_19_5"
+    },
+    {
+      "from": "surf_sport_19",
+      "to": "surt_sports_19"
+    },
+    {
+      "from": "surf_sport_20_1",
+      "to": "surt_sports_20_1"
+    },
+    {
+      "from": "surf_sport_20_2",
+      "to": "surt_sports_20_2"
+    },
+    {
+      "from": "surf_sport_20_3",
+      "to": "surt_sports_20_3"
+    },
+    {
+      "from": "surf_sport_20_4",
+      "to": "surt_sports_20_4"
+    },
+    {
+      "from": "surf_sport_20_5",
+      "to": "surt_sports_20_5"
+    },
+    {
+      "from": "surf_sport_20",
+      "to": "surt_sports_20"
+    }
+  ],
+  "removed_gallery_images": [
+    {
+      "place": "amusement_2",
+      "key": "amusement_2_1"
+    },
+    {
+      "place": "amusement_2",
+      "key": "amusement_2_2"
+    },
+    {
+      "place": "amusement_2",
+      "key": "amusement_2_3"
+    },
+    {
+      "place": "amusement_2",
+      "key": "amusement_2_4"
+    },
+    {
+      "place": "amusement_2",
+      "key": "amusement_2_5"
+    },
+    {
+      "place": "amusement_16",
+      "key": "amusement_16_3"
+    },
+    {
+      "place": "amusement_16",
+      "key": "amusement_16_4"
+    },
+    {
+      "place": "amusement_16",
+      "key": "amusement_16_5"
+    },
+    {
+      "place": "amusement_17",
+      "key": "amusement_17_1"
+    },
+    {
+      "place": "amusement_17",
+      "key": "amusement_17_2"
+    },
+    {
+      "place": "amusement_17",
+      "key": "amusement_17_3"
+    },
+    {
+      "place": "amusement_17",
+      "key": "amusement_17_4"
+    },
+    {
+      "place": "amusement_17",
+      "key": "amusement_17_5"
+    },
+    {
+      "place": "amusement_18",
+      "key": "amusement_18_1"
+    },
+    {
+      "place": "amusement_18",
+      "key": "amusement_18_2"
+    },
+    {
+      "place": "amusement_18",
+      "key": "amusement_18_3"
+    },
+    {
+      "place": "amusement_18",
+      "key": "amusement_18_4"
+    },
+    {
+      "place": "amusement_18",
+      "key": "amusement_18_5"
+    },
+    {
+      "place": "amusement_19",
+      "key": "amusement_19_1"
+    },
+    {
+      "place": "amusement_19",
+      "key": "amusement_19_2"
+    },
+    {
+      "place": "amusement_19",
+      "key": "amusement_19_3"
+    },
+    {
+      "place": "amusement_19",
+      "key": "amusement_19_4"
+    },
+    {
+      "place": "amusement_19",
+      "key": "amusement_19_5"
+    },
+    {
+      "place": "amusement_20",
+      "key": "amusement_20_1"
+    },
+    {
+      "place": "amusement_20",
+      "key": "amusement_20_2"
+    },
+    {
+      "place": "amusement_20",
+      "key": "amusement_20_3"
+    },
+    {
+      "place": "amusement_20",
+      "key": "amusement_20_4"
+    },
+    {
+      "place": "amusement_20",
+      "key": "amusement_20_5"
+    },
+    {
+      "place": "mountain_2",
+      "key": "mountain_2_1"
+    },
+    {
+      "place": "mountain_2",
+      "key": "mountain_2_2"
+    },
+    {
+      "place": "mountain_2",
+      "key": "mountain_2_3"
+    },
+    {
+      "place": "mountain_2",
+      "key": "mountain_2_4"
+    },
+    {
+      "place": "mountain_2",
+      "key": "mountain_2_5"
+    },
+    {
+      "place": "mountain_4",
+      "key": "mountain_4_1"
+    },
+    {
+      "place": "mountain_13",
+      "key": "mountain_13_3"
+    },
+    {
+      "place": "mountain_13",
+      "key": "mountain_13_4"
+    },
+    {
+      "place": "mountain_13",
+      "key": "mountain_13_5"
+    },
+    {
+      "place": "mountain_14",
+      "key": "mountain_14_1"
+    },
+    {
+      "place": "mountain_14",
+      "key": "mountain_14_2"
+    },
+    {
+      "place": "mountain_14",
+      "key": "mountain_14_3"
+    },
+    {
+      "place": "mountain_18",
+      "key": "mountain_18_1"
+    },
+    {
+      "place": "mountain_18",
+      "key": "mountain_18_2"
+    },
+    {
+      "place": "mountain_18",
+      "key": "mountain_18_3"
+    },
+    {
+      "place": "mountain_18",
+      "key": "mountain_18_4"
+    },
+    {
+      "place": "mountain_18",
+      "key": "mountain_18_5"
+    },
+    {
+      "place": "mountain_19",
+      "key": "mountain_19_1"
+    },
+    {
+      "place": "mountain_19",
+      "key": "mountain_19_2"
+    },
+    {
+      "place": "mountain_19",
+      "key": "mountain_19_3"
+    },
+    {
+      "place": "mountain_19",
+      "key": "mountain_19_4"
+    },
+    {
+      "place": "mountain_19",
+      "key": "mountain_19_5"
+    },
+    {
+      "place": "mountain_20",
+      "key": "mountain_20_1"
+    },
+    {
+      "place": "mountain_20",
+      "key": "mountain_20_2"
+    },
+    {
+      "place": "mountain_20",
+      "key": "mountain_20_3"
+    },
+    {
+      "place": "mountain_20",
+      "key": "mountain_20_4"
+    },
+    {
+      "place": "mountain_20",
+      "key": "mountain_20_5"
+    },
+    {
+      "place": "surf_sport_2",
+      "key": "surf_sport_2_1"
+    },
+    {
+      "place": "surf_sport_2",
+      "key": "surf_sport_2_2"
+    },
+    {
+      "place": "surf_sport_2",
+      "key": "surf_sport_2_3"
+    },
+    {
+      "place": "surf_sport_2",
+      "key": "surf_sport_2_4"
+    },
+    {
+      "place": "surf_sport_2",
+      "key": "surf_sport_2_5"
+    },
+    {
+      "place": "surf_sport_5",
+      "key": "surf_sport_5_1"
+    },
+    {
+      "place": "surf_sport_5",
+      "key": "surf_sport_5_2"
+    },
+    {
+      "place": "surf_sport_5",
+      "key": "surf_sport_5_3"
+    },
+    {
+      "place": "surf_sport_5",
+      "key": "surf_sport_5_4"
+    },
+    {
+      "place": "surf_sport_5",
+      "key": "surf_sport_5_5"
+    },
+    {
+      "place": "surf_sport_6",
+      "key": "surf_sport_6_1"
+    },
+    {
+      "place": "surf_sport_6",
+      "key": "surf_sport_6_2"
+    },
+    {
+      "place": "surf_sport_6",
+      "key": "surf_sport_6_3"
+    },
+    {
+      "place": "surf_sport_6",
+      "key": "surf_sport_6_4"
+    },
+    {
+      "place": "surf_sport_9",
+      "key": "surf_sport_9_1"
+    },
+    {
+      "place": "surf_sport_9",
+      "key": "surf_sport_9_2"
+    },
+    {
+      "place": "surf_sport_9",
+      "key": "surf_sport_9_3"
+    },
+    {
+      "place": "surf_sport_9",
+      "key": "surf_sport_9_4"
+    },
+    {
+      "place": "surf_sport_9",
+      "key": "surf_sport_9_5"
+    },
+    {
+      "place": "surf_sport_10",
+      "key": "surf_sport_10_1"
+    },
+    {
+      "place": "surf_sport_10",
+      "key": "surf_sport_10_2"
+    },
+    {
+      "place": "surf_sport_10",
+      "key": "surf_sport_10_3"
+    },
+    {
+      "place": "surf_sport_10",
+      "key": "surf_sport_10_4"
+    },
+    {
+      "place": "surf_sport_10",
+      "key": "surf_sport_10_5"
+    },
+    {
+      "place": "surf_sport_11",
+      "key": "surf_sport_11_1"
+    },
+    {
+      "place": "surf_sport_11",
+      "key": "surf_sport_11_2"
+    },
+    {
+      "place": "surf_sport_11",
+      "key": "surf_sport_11_3"
+    },
+    {
+      "place": "surf_sport_11",
+      "key": "surf_sport_11_4"
+    },
+    {
+      "place": "surf_sport_11",
+      "key": "surf_sport_11_5"
+    },
+    {
+      "place": "surf_sport_12",
+      "key": "surf_sport_12_1"
+    },
+    {
+      "place": "surf_sport_12",
+      "key": "surf_sport_12_2"
+    },
+    {
+      "place": "surf_sport_12",
+      "key": "surf_sport_12_3"
+    },
+    {
+      "place": "surf_sport_13",
+      "key": "surf_sport_13_1"
+    },
+    {
+      "place": "surf_sport_13",
+      "key": "surf_sport_13_2"
+    },
+    {
+      "place": "surf_sport_13",
+      "key": "surf_sport_13_3"
+    },
+    {
+      "place": "surf_sport_13",
+      "key": "surf_sport_13_4"
+    },
+    {
+      "place": "surf_sport_13",
+      "key": "surf_sport_13_5"
+    },
+    {
+      "place": "ghost_towns_9",
+      "key": "ghost_town_9_1"
+    },
+    {
+      "place": "ghost_towns_9",
+      "key": "ghost_town_9_2"
+    },
+    {
+      "place": "ghost_towns_9",
+      "key": "ghost_town_9_3"
+    },
+    {
+      "place": "ghost_towns_9",
+      "key": "ghost_town_9_4"
+    },
+    {
+      "place": "ghost_towns_9",
+      "key": "ghost_town_9_5"
+    },
+    {
+      "place": "ghost_towns_10",
+      "key": "ghost_town_10_1"
+    },
+    {
+      "place": "ghost_towns_10",
+      "key": "ghost_town_10_2"
+    },
+    {
+      "place": "ghost_towns_10",
+      "key": "ghost_town_10_3"
+    },
+    {
+      "place": "ghost_towns_10",
+      "key": "ghost_town_10_4"
+    },
+    {
+      "place": "ghost_towns_10",
+      "key": "ghost_town_10_5"
+    },
+    {
+      "place": "filming_5",
+      "key": "filming_5_1"
+    },
+    {
+      "place": "filming_5",
+      "key": "filming_5_2"
+    },
+    {
+      "place": "filming_5",
+      "key": "filming_5_3"
+    },
+    {
+      "place": "filming_5",
+      "key": "filming_5_4"
+    },
+    {
+      "place": "filming_5",
+      "key": "filming_5_5"
+    },
+    {
+      "place": "filming_6",
+      "key": "filming_6_1"
+    },
+    {
+      "place": "filming_6",
+      "key": "filming_6_2"
+    },
+    {
+      "place": "filming_6",
+      "key": "filming_6_3"
+    },
+    {
+      "place": "filming_6",
+      "key": "filming_6_4"
+    },
+    {
+      "place": "filming_6",
+      "key": "filming_6_5"
+    },
+    {
+      "place": "filming_7",
+      "key": "filming_7_1"
+    },
+    {
+      "place": "filming_7",
+      "key": "filming_7_2"
+    },
+    {
+      "place": "filming_7",
+      "key": "filming_7_3"
+    },
+    {
+      "place": "filming_7",
+      "key": "filming_7_4"
+    },
+    {
+      "place": "filming_7",
+      "key": "filming_7_5"
+    },
+    {
+      "place": "filming_8",
+      "key": "filming_8_1"
+    },
+    {
+      "place": "filming_8",
+      "key": "filming_8_2"
+    },
+    {
+      "place": "filming_8",
+      "key": "filming_8_3"
+    },
+    {
+      "place": "filming_9",
+      "key": "filming_9_1"
+    },
+    {
+      "place": "filming_9",
+      "key": "filming_9_2"
+    },
+    {
+      "place": "filming_9",
+      "key": "filming_9_3"
+    },
+    {
+      "place": "filming_9",
+      "key": "filming_9_4"
+    },
+    {
+      "place": "filming_9",
+      "key": "filming_9_5"
+    },
+    {
+      "place": "filming_10",
+      "key": "filming_10_1"
+    },
+    {
+      "place": "filming_10",
+      "key": "filming_10_2"
+    },
+    {
+      "place": "filming_10",
+      "key": "filming_10_3"
+    },
+    {
+      "place": "filming_10",
+      "key": "filming_10_4"
+    },
+    {
+      "place": "filming_10",
+      "key": "filming_10_5"
+    },
+    {
+      "place": "filming_11",
+      "key": "filming_11_1"
+    },
+    {
+      "place": "filming_11",
+      "key": "filming_11_2"
+    },
+    {
+      "place": "filming_11",
+      "key": "filming_11_3"
+    },
+    {
+      "place": "filming_11",
+      "key": "filming_11_4"
+    },
+    {
+      "place": "filming_11",
+      "key": "filming_11_5"
+    },
+    {
+      "place": "filming_12",
+      "key": "filming_12_1"
+    },
+    {
+      "place": "filming_12",
+      "key": "filming_12_2"
+    },
+    {
+      "place": "filming_12",
+      "key": "filming_12_3"
+    },
+    {
+      "place": "filming_12",
+      "key": "filming_12_4"
+    },
+    {
+      "place": "filming_12",
+      "key": "filming_12_5"
+    },
+    {
+      "place": "weather_3",
+      "key": "weather_3_1"
+    },
+    {
+      "place": "weather_3",
+      "key": "weather_3_2"
+    },
+    {
+      "place": "weather_3",
+      "key": "weather_3_3"
+    },
+    {
+      "place": "weather_3",
+      "key": "weather_3_4"
+    },
+    {
+      "place": "weather_3",
+      "key": "weather_3_5"
+    },
+    {
+      "place": "weather_6",
+      "key": "weather_6_1"
+    },
+    {
+      "place": "weather_6",
+      "key": "weather_6_2"
+    },
+    {
+      "place": "weather_6",
+      "key": "weather_6_3"
+    },
+    {
+      "place": "weather_6",
+      "key": "weather_6_4"
+    },
+    {
+      "place": "weather_6",
+      "key": "weather_6_5"
+    },
+    {
+      "place": "weather_7",
+      "key": "weather_7_1"
+    },
+    {
+      "place": "weather_7",
+      "key": "weather_7_2"
+    },
+    {
+      "place": "weather_7",
+      "key": "weather_7_3"
+    },
+    {
+      "place": "weather_7",
+      "key": "weather_7_4"
+    },
+    {
+      "place": "weather_7",
+      "key": "weather_7_5"
+    },
+    {
+      "place": "weather_8",
+      "key": "weather_8_1"
+    },
+    {
+      "place": "weather_8",
+      "key": "weather_8_2"
+    },
+    {
+      "place": "weather_8",
+      "key": "weather_8_3"
+    },
+    {
+      "place": "weather_8",
+      "key": "weather_8_4"
+    },
+    {
+      "place": "weather_8",
+      "key": "weather_8_5"
+    },
+    {
+      "place": "weather_10",
+      "key": "weather_10_1"
+    },
+    {
+      "place": "weather_10",
+      "key": "weather_10_2"
+    },
+    {
+      "place": "weather_10",
+      "key": "weather_10_3"
+    },
+    {
+      "place": "weather_10",
+      "key": "weather_10_4"
+    },
+    {
+      "place": "weather_10",
+      "key": "weather_10_5"
+    },
+    {
+      "place": "weather_11",
+      "key": "weather_11_1"
+    },
+    {
+      "place": "weather_11",
+      "key": "weather_11_2"
+    },
+    {
+      "place": "weather_11",
+      "key": "weather_11_3"
+    },
+    {
+      "place": "weather_11",
+      "key": "weather_11_4"
+    },
+    {
+      "place": "weather_11",
+      "key": "weather_11_5"
+    },
+    {
+      "place": "weather_14",
+      "key": "weather_14_1"
+    },
+    {
+      "place": "weather_14",
+      "key": "weather_14_2"
+    },
+    {
+      "place": "weather_14",
+      "key": "weather_14_3"
+    },
+    {
+      "place": "weather_14",
+      "key": "weather_14_4"
+    },
+    {
+      "place": "weather_14",
+      "key": "weather_14_5"
+    },
+    {
+      "place": "weather_15",
+      "key": "weather_15_1"
+    },
+    {
+      "place": "weather_15",
+      "key": "weather_15_2"
+    },
+    {
+      "place": "weather_15",
+      "key": "weather_15_3"
+    },
+    {
+      "place": "weather_15",
+      "key": "weather_15_4"
+    },
+    {
+      "place": "weather_16",
+      "key": "weather_16_2"
+    },
+    {
+      "place": "weather_16",
+      "key": "weather_16_3"
+    },
+    {
+      "place": "weather_16",
+      "key": "weather_16_4"
+    },
+    {
+      "place": "weather_16",
+      "key": "weather_16_5"
+    },
+    {
+      "place": "weather_17",
+      "key": "weather_17_1"
+    },
+    {
+      "place": "weather_17",
+      "key": "weather_17_2"
+    },
+    {
+      "place": "weather_17",
+      "key": "weather_17_3"
+    },
+    {
+      "place": "weather_17",
+      "key": "weather_17_4"
+    },
+    {
+      "place": "weather_17",
+      "key": "weather_17_5"
+    },
+    {
+      "place": "weather_18",
+      "key": "weather_18_1"
+    },
+    {
+      "place": "weather_18",
+      "key": "weather_18_2"
+    },
+    {
+      "place": "weather_18",
+      "key": "weather_18_3"
+    },
+    {
+      "place": "weather_18",
+      "key": "weather_18_4"
+    },
+    {
+      "place": "weather_18",
+      "key": "weather_18_5"
+    },
+    {
+      "place": "weather_19",
+      "key": "weather_19_1"
+    },
+    {
+      "place": "weather_19",
+      "key": "weather_19_2"
+    },
+    {
+      "place": "weather_19",
+      "key": "weather_19_3"
+    },
+    {
+      "place": "weather_19",
+      "key": "weather_19_4"
+    },
+    {
+      "place": "weather_19",
+      "key": "weather_19_5"
+    },
+    {
+      "place": "weather_20",
+      "key": "weather_20_1"
+    },
+    {
+      "place": "weather_20",
+      "key": "weather_20_2"
+    },
+    {
+      "place": "weather_20",
+      "key": "weather_20_3"
+    },
+    {
+      "place": "weather_20",
+      "key": "weather_20_4"
+    },
+    {
+      "place": "weather_20",
+      "key": "weather_20_5"
+    },
+    {
+      "place": "clubs_11",
+      "key": "clubs_11_3"
+    },
+    {
+      "place": "clubs_11",
+      "key": "clubs_11_4"
+    }
+  ],
+  "cover_from_gallery": [
+    {
+      "place": "romantic_11",
+      "from": "romantic_11",
+      "to": "romantic_11_1"
+    },
+    {
+      "place": "romantic_12",
+      "from": "romantic_12",
+      "to": "romantic_12_1"
+    },
+    {
+      "place": "nature_6",
+      "from": "nature_6",
+      "to": "nature_6_1"
+    },
+    {
+      "place": "mountain_16",
+      "from": "mountain_16",
+      "to": "mountain_16_1"
+    },
+    {
+      "place": "mountain_17",
+      "from": "mountain_17",
+      "to": "mountain_17_1"
+    },
+    {
+      "place": "filming_8",
+      "from": "filming_8",
+      "to": "filming_8_4"
+    },
+    {
+      "place": "weather_4",
+      "from": "weather_4",
+      "to": "weather_4_1"
+    },
+    {
+      "place": "weather_12",
+      "from": "weather_12",
+      "to": "weather_12_1"
+    },
+    {
+      "place": "weather_15",
+      "from": "weather_15",
+      "to": "weather_15_5"
+    },
+    {
+      "place": "weather_16",
+      "from": "weather_16",
+      "to": "weather_16_1"
+    },
+    {
+      "place": "destinations_11",
+      "from": "destination_11",
+      "to": "destination_11_1"
+    },
+    {
+      "place": "destinations_12",
+      "from": "destination_12",
+      "to": "destination_12_1"
+    },
+    {
+      "place": "destinations_13",
+      "from": "destination_13",
+      "to": "destination_13_1"
+    },
+    {
+      "place": "destinations_14",
+      "from": "destination_14",
+      "to": "destination_14_1"
+    },
+    {
+      "place": "destinations_15",
+      "from": "destination_15",
+      "to": "destination_15_1"
+    },
+    {
+      "place": "destinations_16",
+      "from": "destination_16",
+      "to": "destination_16_1"
+    },
+    {
+      "place": "destinations_17",
+      "from": "destination_17",
+      "to": "destination_17_1"
+    },
+    {
+      "place": "destinations_18",
+      "from": "destination_18",
+      "to": "destination_18_1"
+    },
+    {
+      "place": "destinations_19",
+      "from": "destination_19",
+      "to": "destination_19_1"
+    },
+    {
+      "place": "destinations_20",
+      "from": "destination_20",
+      "to": "destination_20_1"
+    }
+  ],
+  "placeholder_covers": [
+    {
+      "place": "mountain_18",
+      "from": "mountain_18"
+    },
+    {
+      "place": "mountain_19",
+      "from": "mountain_19"
+    },
+    {
+      "place": "mountain_20",
+      "from": "mountain_20"
+    },
+    {
+      "place": "ghost_towns_9",
+      "from": "ghost_town_9"
+    },
+    {
+      "place": "ghost_towns_10",
+      "from": "ghost_town_10"
+    },
+    {
+      "place": "filming_6",
+      "from": "filming_6"
+    },
+    {
+      "place": "filming_7",
+      "from": "filming_7"
+    },
+    {
+      "place": "filming_10",
+      "from": "filming_10"
+    },
+    {
+      "place": "filming_11",
+      "from": "filming_11"
+    },
+    {
+      "place": "filming_12",
+      "from": "filming_12"
+    },
+    {
+      "place": "weather_3",
+      "from": "weather_3"
+    },
+    {
+      "place": "weather_7",
+      "from": "weather_7"
+    },
+    {
+      "place": "weather_8",
+      "from": "weather_8"
+    },
+    {
+      "place": "weather_11",
+      "from": "weather_11"
+    },
+    {
+      "place": "weather_17",
+      "from": "weather_17"
+    },
+    {
+      "place": "weather_18",
+      "from": "weather_18"
+    },
+    {
+      "place": "weather_19",
+      "from": "weather_19"
+    },
+    {
+      "place": "weather_20",
+      "from": "weather_20"
+    }
+  ],
+  "gallery_from_cover": [
+    "amusement_2",
+    "amusement_17",
+    "amusement_18",
+    "amusement_19",
+    "amusement_20",
+    "mountain_2",
+    "surf_sport_2",
+    "surf_sport_5",
+    "surf_sport_9",
+    "surf_sport_10",
+    "surf_sport_11",
+    "surf_sport_13",
+    "filming_5",
+    "filming_9",
+    "weather_6",
+    "weather_10",
+    "weather_14"
+  ]
+}
